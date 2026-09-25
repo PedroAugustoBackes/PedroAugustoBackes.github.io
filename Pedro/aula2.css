@@ -1,0 +1,49 @@
+body{
+    color: red;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+background-color: black;
+}
+
+P{
+background-color: black;
+color: blue;
+padding: spx ;
+}
+
+
+
+
+div{
+  margin-bottom: 20 px;
+ background-color: black
+margin: 20 px;
+ margin-left: 10 px;
+border-radius: 10 px ;
+border: 3px solid white;
+padding: 10 px;
+
+}
+
+
+div p{
+
+
+    border-radius: 20 px;
+}
+
+
+div:hover{
+
+    background-color: white;
+}
+
+
+
+P OVER{
+
+
+    opacity: 1;
+}
+
+
+

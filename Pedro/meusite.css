@@ -1,0 +1,19 @@
+body{
+background-color: cadetblue;
+align-items: center;
+
+}
+
+.duvidas{
+
+text-align: center;
+margin-top: 20px;
+}
+
+.duvidas button{
+
+width: 200px;
+height: 60px;
+font-size: 20px;
+
+}

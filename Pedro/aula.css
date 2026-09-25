@@ -1,0 +1,33 @@
+/*
+Seletor   -quem quero estilizar? - paragrafo
+Atributo  -oque quero estilizar? -cor
+valor     -como quero estilizar?
+
+
+*/
+
+p{
+    color:rgb(0, 102, 255) ;
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+    background-color: black;
+    text-align: center;
+}
+
+h1{
+text-align: center;
+color: red;
+
+}
+
+body{
+background-color: black;
+
+}
+
+img{
+width: 500px;
+border: 8px solid black
+/*css border styles*/
+
+}
